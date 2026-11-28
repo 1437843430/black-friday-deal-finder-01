@@ -16,7 +16,10 @@ export const COMPARE_GROUPS = [
   {
     product: "Apple MacBook Air 13-inch (M5)",
     ids: ["macbook-air-m5-amazon", "macbook-air-m5-bestbuy"],
-    others: [],
+    others: [
+      { store: "Amazon", price: 999 },
+      { store: "Best Buy", price: 1049 },
+    ],
     takeaway: "Amazon is $50 cheaper than Best Buy for the same laptop.",
   },
   {

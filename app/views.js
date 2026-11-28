@@ -46,8 +46,13 @@ ${dealRows(deals)}
 
 export function detailPage(d, siblings) {
   const group = COMPARE_GROUPS.find((g) => g.ids.includes(d.id));
+  // The comparison lists this deal's own store and price first, marked,
+  // then the other stores, so the reader can see at a glance whether the
+  // deal they are on is the cheapest one.
   const otherRows = group
-    ? group.others
+    ? `<li><strong>${escape(d.store)}: ${usd(d.price)}</strong> (this deal)</li>` +
+      group.others
+        .filter((o) => o.store !== d.store)
         .map((o) => `<li>${escape(o.store)}: ${usd(o.price)}</li>`)
         .join("")
     : "";
