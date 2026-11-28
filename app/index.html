@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finder — Real Black Friday deals</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">Friday Finder</a>
+  <p class="tagline">Real Black Friday deals, checked today — no inflated sales, no guesswork.</p>
+  <p id="stats" class="stats"></p>
+</header>
+<section class="controls" aria-label="Search and filter deals">
+  <label>Search <input id="search" type="search" placeholder="Try AirPods, TV, Dyson&hellip;"></label>
+  <label>Category <select id="category"><option value="All">All categories</option></select></label>
+  <label>Store <select id="store"><option value="All">All stores</option></select></label>
+  <label>Discount <select id="discount">
+    <option value="0">Any discount</option>
+    <option value="30">30% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select></label>
+  <label>Verdict <select id="verdict">
+    <option value="All">Any verdict</option>
+    <option value="new-low">New low</option>
+    <option value="strong">Strong deal</option>
+    <option value="good">Good deal</option>
+    <option value="routine">Routine sale</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="discount">Biggest discount</option>
+    <option value="saving">Biggest saving ($)</option>
+    <option value="price-low">Lowest price</option>
+    <option value="price-high">Highest price</option>
+    <option value="verdict">Best verdict first</option>
+  </select></label>
+</section>
+<p id="count" class="count"></p>
+<main id="app"></main>
+<footer>
+  <p>Friday Finder is an independent deal board. Prices were read on 28 November 2026 in the source named on each deal; stores can change them or sell out. Every deal links to its store &mdash; this site takes no payment from any store.</p>
+  <p>Black Friday 2026 is Friday 27 November; Cyber Monday is Monday 30 November. Most sales here run through Sunday 29 November.</p>
+</footer>
+</body>
+</html>
